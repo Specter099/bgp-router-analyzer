@@ -2,5 +2,5 @@
 # Includes everything in requirements.txt so the two cannot drift.
 -r requirements.txt
 
-httpx~=0.28
+httpx~=0.29
 pytest~=9.1
