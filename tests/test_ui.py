@@ -91,7 +91,7 @@ def test_raw_asgi_traversal_cannot_escape_dist(ui_app):
 
     async def run(path: str) -> dict:
         scope = {
-            "type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1",
+            "type": "http", "asgi": {"version": "3.0", "spec_version": "2.4"}, "http_version": "1.1",
             "method": "GET", "scheme": "http", "path": path, "raw_path": path.encode(),
             "query_string": b"", "root_path": "", "headers": [(b"host", b"testserver")],
             "client": ("127.0.0.1", 1234), "server": ("testserver", 80),
